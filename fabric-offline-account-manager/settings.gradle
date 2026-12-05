@@ -1,6 +1,8 @@
 pluginManagement {
     repositories {
         maven { url = "https://maven.fabricmc.net/" }
+        // Mirror Maven Central to reduce transient 429 rate-limit failures on CI.
+        maven { url = "https://maven.aliyun.com/repository/central" }
         gradlePluginPortal()
         mavenCentral()
     }
