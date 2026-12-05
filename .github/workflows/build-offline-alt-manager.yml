@@ -27,7 +27,13 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
       - name: Build mod
         working-directory: fabric-offline-account-manager
-        run: gradle build --no-daemon
+        run: |
+          for attempt in 1 2 3; do
+            gradle build --no-daemon && exit 0
+            echo "Gradle build attempt $attempt failed; retrying after 20 seconds..."
+            sleep 20
+          done
+          exit 1
       - name: Upload mod JAR
         uses: actions/upload-artifact@v4
         with:
