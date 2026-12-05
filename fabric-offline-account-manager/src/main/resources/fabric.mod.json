@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "trigger_alt_manager",
+  "version": "${version}",
+  "name": "Trigger Alt Manager",
+  "description": "A lightweight local offline-profile manager for Minecraft 1.21.4.",
+  "authors": ["essde342-bit"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.essde342.altmanager.TriggerAltManager"
+    ]
+  },
+  "mixins": [
+    "trigger_alt_manager.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
