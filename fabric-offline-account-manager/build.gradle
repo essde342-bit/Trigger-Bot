@@ -10,6 +10,8 @@ base {
 }
 
 repositories {
+    // Use a Central mirror as a fallback for CI runners hitting Maven Central rate limits.
+    maven { url = "https://maven.aliyun.com/repository/central" }
     mavenCentral()
 }
 
