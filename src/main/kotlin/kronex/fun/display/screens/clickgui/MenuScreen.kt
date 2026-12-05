@@ -49,8 +49,8 @@ object MenuScreen : Screen(Text.literal("Astra Client")) {
         Category.PLAYER to "Игрок",
         Category.MISC to "Разное"
     )
-    private val galahadFont = Identifier.of("triggerbot", "galahad")
-    private val menuFont = Identifier.of("triggerbot", "pt_sans")
+    private val galahadFont = Identifier.ofVanilla("default")
+    private val menuFont = Identifier.ofVanilla("default")
 
     private val background = 0xF20B0B0D.toInt()
     private val sidebarBackground = 0xFF0D0D0F.toInt()
