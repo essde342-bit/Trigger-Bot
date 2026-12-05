@@ -1,4 +1,5 @@
 name: Build Fabric 1.21.4 Alt Manager
+# Rebuild after the 1.21.4 title-screen mixin compatibility fix.
 
 on:
   push:
